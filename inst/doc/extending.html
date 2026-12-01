@@ -758,8 +758,11 @@ like this:</p>
 <p>See <code>load_options()</code> for more details.</p>
 <p>Your package only needs to be installed when the user documents the
 package, which doesn’t correspond precisely to any field in the
-<code>DESCRIPTION</code>. However, you can think of it as a development
-dependency and hence put it in the <code>Suggests:</code> field:</p>
+<code>DESCRIPTION</code>. (If the target package is the package defining
+the roclet, it doesn’t need to be installed: roxygen2 finds roclets
+after loading the package code.) However, you can think of it as a
+development dependency and hence put it in the <code>Suggests:</code>
+field:</p>
 <div class="sourceCode" id="cb22"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" tabindex="-1"></a>usethis<span class="sc">::</span><span class="fu">use_package</span>(<span class="st">&quot;yourPackage&quot;</span>, <span class="at">type =</span> <span class="st">&quot;Suggests&quot;</span>)</span></code></pre></div>
 <p>You don’t have to do this, but it will help other developers working
 on the target package.</p>

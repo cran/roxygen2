@@ -1,6 +1,6 @@
 Package: roxygen2
 Title: In-Line Documentation for R
-Version: 8.1.1
+Version: 8.1.2
 Authors@R: c(
     person("Hadley", "Wickham", , "hadley@posit.co", role = c("aut", "cre", "cph"),
            comment = c(ORCID = "0000-0003-4757-117X")),
@@ -8,7 +8,7 @@ Authors@R: c(
     person("Gábor", "Csárdi", , "csardi.gabor@gmail.com", role = "aut"),
     person("Manuel", "Eugster", role = c("aut", "cph")),
     person("Posit Software, PBC", role = c("cph", "fnd"),
-           comment = c(ROR = "03wc8by49"))
+           comment = c(ROR = "https://ror.org/03wc8by49"))
   )
 Description: Generate your Rd documentation, 'NAMESPACE' file, and
     collation field using specially formatted comments. Writing
@@ -22,7 +22,7 @@ Depends: R (>= 4.1)
 Imports: brew, cli (>= 3.3.0), commonmark, desc (>= 1.2.0), knitr,
         lifecycle, methods, pkgload (>= 1.5.2), R6 (>= 2.1.2), rdtools
         (>= 0.1.0), rlang (>= 1.1.0), stats, utils, withr, xml2
-Suggests: covr, R.methodsS3, S7, R.oo, rmarkdown (>= 2.16), testthat
+Suggests: covr, R.methodsS3, R.oo, rmarkdown (>= 2.16), S7, testthat
         (>= 3.1.2), yaml
 LinkingTo: cpp11
 VignetteBuilder: knitr
@@ -30,13 +30,13 @@ Config/Needs/development: testthat
 Config/Needs/website: tidyverse/tidytemplate
 Config/roxygen2/load: installed
 Config/roxygen2/markdown: TRUE
-Config/roxygen2/version: 8.1.0.9000
+Config/roxygen2/version: 8.1.1.9000
 Config/testthat/edition: 3
 Config/testthat/parallel: TRUE
 Encoding: UTF-8
 Language: en-GB
 NeedsCompilation: yes
-Packaged: 2026-10-08 20:31:11 UTC; hadleywickham
+Packaged: 2026-11-30 19:52:13 UTC; hadleywickham
 Author: Hadley Wickham [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0003-4757-117X>),
   Peter Danenberg [aut, cph],
@@ -45,4 +45,4 @@ Author: Hadley Wickham [aut, cre, cph] (ORCID:
   Posit Software, PBC [cph, fnd] (ROR: <https://ror.org/03wc8by49>)
 Maintainer: Hadley Wickham <hadley@posit.co>
 Repository: CRAN
-Date/Publication: 2026-10-08 22:30:02 UTC
+Date/Publication: 2026-12-01 08:30:08 UTC

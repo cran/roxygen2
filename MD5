@@ -1,7 +1,7 @@
-b79ecae47c8ffb07c9c93bc9bb871916 *DESCRIPTION
+b9527f21c8f00079c8fb9bc414633d0a *DESCRIPTION
 b936b80d5074f0d9f8f3414089e14957 *LICENSE
 9384c3e6682ff67ae0150ac07072d9cc *NAMESPACE
-3c6b83ec7790cd3e6a4f9414acd77afe *NEWS.md
+c9fa513d26e6bd92e2955d0782d478c4 *NEWS.md
 a774889e05e23a76972ecc257438b11d *R/block.R
 cc844a695dc4e911a130bafb80768ac2 *R/collate.R
 1b26b2d53a174f140d993ac6b71a3d82 *R/cpp11.R
@@ -19,9 +19,9 @@ fa5adaeac61af60a30437726b0c76cdf *R/markdown.R
 e9aab7c332f2b79bc2ecac0aefbcad20 *R/namespace.R
 09216e6111a0f89674d6a3612c3f0a92 *R/object-defaults.R
 60dec1ab4d5d8202c18aa40f58c2c79a *R/object-format.R
-086c03143dddb81edc09a45d9bfce5ea *R/object-from-call.R
+1775f9672a76ae8f95b5c0696f21646d *R/object-from-call.R
 88f086ac9b421303c2b04f52a54a0f13 *R/object-import.R
-f3da69dbe72b148708607690b85a813a *R/object-package.R
+75b7b23f2a9dfad6b43b1be2d879276b *R/object-package.R
 341d742d0e4ddd97dbedcae045bc6a29 *R/object-r6.R
 f838d41346ff96e8a0dc6219b528a75b *R/object-rc.R
 e0b845706c5db3261e3a14ba4fda4523 *R/object-s3.R
@@ -58,7 +58,7 @@ c85adfac9d5ab6d57b9f4c9c03bc50b3 *R/rd-section.R
 eae0ce35fc2f958222ca246a25f32021 *R/roxygen2-package.R
 272aaa91e47921c981d3d01175272ab5 *R/roxygenize-needs.R
 8f237da99aee8a76d8e6905a53f06027 *R/roxygenize-setup.R
-44291f84bb460f4e3f537c07b7995751 *R/roxygenize.R
+e232d76a4c5186913bdba96c353409e1 *R/roxygenize.R
 b137feae6a5170c73fe94e30a28499fc *R/safety.R
 9abd8330a5fd6b9403d77b4bcfb69dd3 *R/select-args.R
 dc417b82fa4272fcdafe3164970570bd *R/tag-metadata.R
@@ -75,11 +75,11 @@ a64663fe8ac9d6e240da56032a9f3444 *R/utils-rd.R
 513aa5bf1ac28fbd07a9b7edc123bc94 *R/utils.R
 7c8930665e5f18d2e2f48c1a73501827 *R/vignette.R
 4df50b4923df32583a121ab3f3c4c368 *R/zzz.R
-161d574f1b7208e7792cd05a02e9dc1c *README.md
+4a919c7a0e617bff317275aaffd529a9 *README.md
 7713e1aa9d21a25fabf552ec7a2d9025 *build/vignette.rds
 837e02d408f658236f722fd2a41d483b *inst/doc/extending.R
-d3c9265da409d2f6cc2f532de94b38e2 *inst/doc/extending.Rmd
-42314f630adad70544c4f7c97f995138 *inst/doc/extending.html
+08111410f4724c2d31e94c15d9770758 *inst/doc/extending.Rmd
+1a6d6e7fc9d03e697b52072b8487cbc6 *inst/doc/extending.html
 609f8f5a95016fd6daa139ae22669aae *inst/doc/index-crossref.R
 c9a641c4fc37ad7dcebe2651ff178f94 *inst/doc/index-crossref.Rmd
 5caab7127621d9562561936749af0361 *inst/doc/index-crossref.html
@@ -125,7 +125,7 @@ ddb616baee106d36f51089c184038bf5 *man/RoxyTopic.Rd
 ed42e3fbd7cc30bc6ca8fa9b658e24a8 *man/figures/lifecycle-stable.svg
 bf2f1ad432ecccee3400afe533404113 *man/figures/lifecycle-superseded.svg
 495cd86c483b2786a06bd04931ba42b3 *man/figures/logo.png
-60843ab425df1c9bf55cad7525060e87 *man/figures/test-figure-1.png
+200918655355c4e2caf69b134313b652 *man/figures/test-figure-1.png
 c1b1bef29ede8fca2f0c9f508c122aef *man/is_s3_generic.Rd
 a69627fbb9aad7681c7003f71274d5d7 *man/load.Rd
 83623099744c222fd040915debd29001 *man/load_options.Rd
@@ -145,7 +145,7 @@ f25d67925437393d0cd25483c935bc2b *man/roclet_find.Rd
 5f03b7e60f6f2f7ecab84558b5843602 *man/roxy_block.Rd
 bac9ab70f80be189c6aa47137ad1c0e2 *man/roxy_tag.Rd
 4dae2c9ac9e0c6437b1aabafef55938c *man/roxy_tag_rd.Rd
-24891c213bf4910807829b11413b73ce *man/roxygen2-package.Rd
+6bd091fe3d051b3107958094241b50ba *man/roxygen2-package.Rd
 985ee6d6da61d89e60e40ae9f064c917 *man/roxygenize.Rd
 0707dc56ab185b50dfeba059861a67d7 *man/tag_parsers.Rd
 dc027764052c815a1ebfe8228008048e *man/tags-index-crossref.Rd
@@ -184,7 +184,7 @@ f3cb5d8e284d509c3215e25aa977e78b *tests/testthat/_snaps/namespace.md
 6d87127c3f780ee2afc8695c386704aa *tests/testthat/_snaps/object-format.md
 45f4d22afc396372a74917316272d723 *tests/testthat/_snaps/object-from-call.md
 dac65f5cf5876a618ac29a84684f130f *tests/testthat/_snaps/object-import.md
-4ca2da653576c5fd93645ef0c18dac59 *tests/testthat/_snaps/object-package.md
+c76d9eb8aa27dd0715ccb9bbf2609883 *tests/testthat/_snaps/object-package.md
 c5196f40c98f940885f0c590a9770e4c *tests/testthat/_snaps/object-r6.md
 145d2317ec7fdd70115b5686921bde7c *tests/testthat/_snaps/options.md
 9a24e2647f2de3184b7137bc022dedd1 *tests/testthat/_snaps/rd-describe-in.md
@@ -298,6 +298,7 @@ dd1e3d5f91d3a57def1d977acada05b8 *tests/testthat/test-rd-section.R
 2c5988cc6b5a8fc50fb683bae7ac1d28 *tests/testthat/test-rd-template.R
 903a634b3b8b99285ba1753d4888362b *tests/testthat/test-rd-usage.R
 3433fab0bd33d24b1423bb1d82518b11 *tests/testthat/test-rd.R
+0c14e6a2e311525345c9e40fadbdf09a *tests/testthat/test-roclet.R
 0010ce61ad6383afdbb34f27524ceb53 *tests/testthat/test-roxygenize-needs.R
 c1de860595d27bba7d04f8d80aa8e733 *tests/testthat/test-roxygenize-setup.R
 1bb94eaf389703762788f39f7734c86e *tests/testthat/test-roxygenize.R
@@ -352,7 +353,7 @@ ebbeb3944c797b87fef85fecb3f9132a *tests/testthat/testRawNamespace/R/a.R
 d1e8df72ac79d2182b48f682ee7a4f38 *tests/testthat/testUtf8Escape/R/a.R
 760653a2ca5e544bf90b858685229e17 *tests/testthat/up-to-date/DESCRIPTION
 cc78dd8e17fcc9728a27152a7848c4d5 *tests/testthat/up-to-date/R/foo.R
-d3c9265da409d2f6cc2f532de94b38e2 *vignettes/extending.Rmd
+08111410f4724c2d31e94c15d9770758 *vignettes/extending.Rmd
 c9a641c4fc37ad7dcebe2651ff178f94 *vignettes/index-crossref.Rmd
 89c0ccdb95aaf35f713fb9198d775143 *vignettes/namespace.Rmd
 6f664436f18981af7c8261443d0da8bf *vignettes/rd-R6.Rmd
